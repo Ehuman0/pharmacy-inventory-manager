@@ -19,7 +19,7 @@ A Python web application for pharmaceutical stock control built with **Streamlit
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/<your-username>/pharmacy-inventory-manager.git
+git clone https://github.com/Ehuman0/pharmacy-inventory-manager.git
 cd pharmacy-inventory-manager
 python3 -m venv .venv
 source .venv/bin/activate
