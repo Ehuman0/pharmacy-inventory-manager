@@ -29,7 +29,7 @@ streamlit run app.py
 
 ### Windows
 ```powershell
-git clone https://github.com/<your-username>/pharmacy-inventory-manager.git
+git clone https://github.com/Ehuman0/pharmacy-inventory-manager.git
 cd pharmacy-inventory-manager
 python -m venv .venv
 .venv\Scripts\activate
